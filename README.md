@@ -18,9 +18,9 @@
 
 #### ⚡ Stats
 
-I joined GitHub **10** years ago and have since pushed **33327** commits, opened **837** issues, submitted **1874** pull requests, and earned **23381** stars across **174** personal projects, with contributions to **95** public repositories.
+I joined GitHub **10** years ago and have since pushed **33363** commits, opened **837** issues, submitted **1874** pull requests, and earned **23388** stars across **174** personal projects, with contributions to **94** public repositories.
 
-I'm currently on a **2871**-day commit streak.
+I'm currently on a **2873**-day commit streak.
 
 <details>
 <summary>Pre-AI projects</summary>
@@ -68,7 +68,7 @@ Run `ssh git.orhun.dev` to browse my repositories in your terminal.
   <img src="https://blog.orhun.dev/sponsors/sap.png" alt="SAP" height="40">
 </a>
 
-Also big thanks to my [31](https://github.com/sponsors/orhun) sponsors!
+Also big thanks to my [30](https://github.com/sponsors/orhun) sponsors!
 
 <div align="right">
 
